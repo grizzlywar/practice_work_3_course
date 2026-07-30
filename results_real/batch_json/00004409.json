@@ -1,0 +1,233 @@
+{
+    "inputComponent": [
+        {
+            "componentName": "Round bar, Ø32 mm",
+            "componentDetails": "Hot-rolled round bar, Ø32 mm, Alloy steel"
+        }
+    ],
+    "stages": [
+        {
+            "stageNumber": 1,
+            "stageName": "Cutting",
+            "equipment": "Knuth ABS 320B Fully automatic band saw",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Cut workpiece to size Ø32 х 31.75 mm"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                },
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                }
+            ]
+        },
+        {
+            "stageNumber": 2,
+            "stageName": "Turning",
+            "equipment": "Universal screw-cutting lathe IZH 250ITVM.01",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Turn outer diameter to Ø31.75 mm"
+                },
+                {
+                    "stepNumber": 2,
+                    "action": "Face both ends to ensure height of 31.75 mm"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Vernier caliper",
+                    "standard": "ISO 13385-1"
+                },
+                {
+                    "toolingName": "Outside micrometer",
+                    "standard": "ISO 3611"
+                },
+                {
+                    "toolingName": "Workshop fixtures",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 3,
+            "stageName": "Inspection",
+            "equipment": "Inspection table",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Verify outer diameter, length, and flatness"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Vernier caliper",
+                    "standard": "ISO 13385-1"
+                },
+                {
+                    "toolingName": "Outside micrometer",
+                    "standard": "ISO 3611"
+                },
+                {
+                    "toolingName": "Dial indicator",
+                    "standard": ""
+                },
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 4,
+            "stageName": "CNC milling",
+            "equipment": "Vertical machining center",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Drill and ream four holes with radius 2.75 mm and depth 4.76 mm"
+                },
+                {
+                    "stepNumber": 2,
+                    "action": "Drill and ream one central hole with radius 4.76 mm and depth 4.76 mm"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Twist drill",
+                    "standard": "ISO 235"
+                },
+                {
+                    "toolingName": "Reamer",
+                    "standard": "ISO 1938-1"
+                },
+                {
+                    "toolingName": "Workshop fixtures",
+                    "standard": ""
+                },
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                }
+            ]
+        },
+        {
+            "stageNumber": 5,
+            "stageName": "Inspection",
+            "equipment": "Inspection table",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Verify hole dimensions, depth, and positioning"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Plain plug gauge",
+                    "standard": "ISO 1938-1"
+                },
+                {
+                    "toolingName": "Precision gauge pin set",
+                    "standard": "ISO 1938-1"
+                },
+                {
+                    "toolingName": "Dial bore gauge",
+                    "standard": "ISO 463"
+                },
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 6,
+            "stageName": "Bench work",
+            "equipment": "Workbench with fume extraction",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Break sharp edges and deburr all holes"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Hand file",
+                    "standard": ""
+                },
+                {
+                    "toolingName": "Radius gauge",
+                    "standard": "ISO 13385-2"
+                },
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 7,
+            "stageName": "Inspection",
+            "equipment": "Inspection table",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Final verification of all dimensions and surface finish"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                },
+                {
+                    "toolingName": "Vernier caliper",
+                    "standard": "ISO 13385-1"
+                },
+                {
+                    "toolingName": "Surface roughness standards set",
+                    "standard": "ISO 21920"
+                },
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 8,
+            "stageName": "Surface coating",
+            "equipment": "Equipment of the subcontracting enterprise",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Apply protective electroplated coating"
+                }
+            ]
+        },
+        {
+            "stageNumber": 9,
+            "stageName": "Inspection",
+            "equipment": "Inspection table",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Perform incoming inspection according to company standard"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        }
+    ]
+}

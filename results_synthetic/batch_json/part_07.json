@@ -1,0 +1,215 @@
+{
+  "inputComponent": [
+    {
+      "componentName": "Locating pin block",
+      "componentDetails": "Machined metal component (synthetic test part)"
+    }
+  ],
+  "stages": [
+    {
+      "stageNumber": 1,
+      "stageName": "Cutting",
+      "equipment": "TRUMPF TC L Laser cutting machine",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Analyse the drawing"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Cut the workpiece to size"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Deburr sharp edges"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Vernier caliper",
+          "standard": "ISO 13385-1"
+        },
+        {
+          "toolingName": "Band saw blade",
+          "standard": "ISO 4875"
+        }
+      ]
+    },
+    {
+      "stageNumber": 2,
+      "stageName": "Turning",
+      "equipment": "JET JTL-618DTC DRO lathe",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Mount workpiece in chuck"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Rough turning of outer diameter"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Face the ends"
+        },
+        {
+          "stepNumber": 4,
+          "action": "Semi-finish turning"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Turning tool holder",
+          "standard": "ISO 5610"
+        }
+      ]
+    },
+    {
+      "stageNumber": 3,
+      "stageName": "CNC machining center operations",
+      "equipment": "Haas Super Mini Mill CNC Vertical machining center",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Load CNC program"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Finish milling of surfaces"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "End mill",
+          "standard": "ISO 1641"
+        },
+        {
+          "toolingName": "CMM probe"
+        }
+      ]
+    },
+    {
+      "stageNumber": 4,
+      "stageName": "Drilling",
+      "equipment": "Knuth KST Bench drill press",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Mark hole centres"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Drill holes"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Countersink",
+          "standard": "ISO 3294"
+        },
+        {
+          "toolingName": "Drill chuck",
+          "standard": "ISO 2338"
+        }
+      ]
+    },
+    {
+      "stageNumber": 5,
+      "stageName": "Milling",
+      "equipment": "Knuth Tool milling machine WF 4.1",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Fix workpiece on table"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Rough milling of contour"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Machine vice",
+          "standard": "ISO 16156"
+        }
+      ]
+    },
+    {
+      "stageNumber": 6,
+      "stageName": "Bench work",
+      "equipment": "Bench work table",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Deburr all edges"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Hand-fit mating surfaces"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Deburring tool"
+        },
+        {
+          "toolingName": "Flat file",
+          "standard": "ISO 234-1"
+        }
+      ]
+    },
+    {
+      "stageNumber": 7,
+      "stageName": "Surface coating",
+      "equipment": "Equipment of the subcontracting enterprise",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Degrease surfaces"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Apply protective coating"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Dry the coating"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Spray gun"
+        }
+      ]
+    },
+    {
+      "stageNumber": 8,
+      "stageName": "Inspection",
+      "equipment": "Inspection table",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Check dimensions against drawing"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Check surface roughness"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Fill inspection report"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Vernier caliper",
+          "standard": "ISO 13385-1"
+        },
+        {
+          "toolingName": "Surface roughness tester",
+          "standard": "ISO 21920-3"
+        }
+      ]
+    }
+  ]
+}

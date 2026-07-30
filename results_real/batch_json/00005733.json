@@ -1,0 +1,221 @@
+{
+    "inputComponent": [
+        {
+            "componentName": "Round bar, Ø50.8 mm",
+            "componentDetails": "Round bar, Ø50.8 mm, length 60 mm, Alloy steel"
+        }
+    ],
+    "stages": [
+        {
+            "stageNumber": 1,
+            "stageName": "Cutting",
+            "equipment": "Knuth ABS 320B Fully automatic band saw",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Cut workpiece to size 50.8 mm in diameter and 6.35 mm in height"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                },
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 2,
+            "stageName": "Turning",
+            "equipment": "Universal screw-cutting lathe IZH 250ITVM.01",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Set up and clamp the workpiece"
+                },
+                {
+                    "stepNumber": 2,
+                    "action": "Face end surface by 0.5 mm"
+                },
+                {
+                    "stepNumber": 3,
+                    "action": "Turn outer diameter to 50.8 mm with a tolerance of ±0.05 mm"
+                },
+                {
+                    "stepNumber": 4,
+                    "action": "Part off the workpiece to final length of 6.35 mm"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Vernier caliper",
+                    "standard": "ISO 13385-1"
+                },
+                {
+                    "toolingName": "Outside micrometer",
+                    "standard": "ISO 3611"
+                },
+                {
+                    "toolingName": "Workshop fixtures",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 3,
+            "stageName": "Inspection",
+            "equipment": "Inspection table",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Verify dimensions: length, diameter, and flatness"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                },
+                {
+                    "toolingName": "Outside micrometer",
+                    "standard": "ISO 3611"
+                },
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 4,
+            "stageName": "Drilling",
+            "equipment": "Bench drilling machine 2M112",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Mark center for hole Ø4 mm (radius 2 mm) on one face"
+                },
+                {
+                    "stepNumber": 2,
+                    "action": "Drill hole Ø4 mm to depth 6.35 mm"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Twist drill",
+                    "standard": "ISO 235"
+                },
+                {
+                    "toolingName": "Plain plug gauge",
+                    "standard": "ISO 1938-1"
+                },
+                {
+                    "toolingName": "Workshop fixtures",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 5,
+            "stageName": "Inspection",
+            "equipment": "Inspection table",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Verify hole diameter and depth using plug gauge and digital caliper"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Plain plug gauge",
+                    "standard": "ISO 1938-1"
+                },
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                },
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 6,
+            "stageName": "Bench work",
+            "equipment": "Workbench with fume extraction",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Break sharp edges around the drilled hole and periphery"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Hand file",
+                    "standard": ""
+                },
+                {
+                    "toolingName": "Radius gauge",
+                    "standard": "ISO 13385-2"
+                }
+            ]
+        },
+        {
+            "stageNumber": 7,
+            "stageName": "Inspection",
+            "equipment": "Inspection table",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Final verification of all dimensions and surface finish"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                },
+                {
+                    "toolingName": "Surface roughness standards set",
+                    "standard": "ISO 21920"
+                },
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 8,
+            "stageName": "Surface coating",
+            "equipment": "Equipment of the subcontracting enterprise",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Apply protective electroplated coating as per technical specifications"
+                }
+            ]
+        },
+        {
+            "stageNumber": 9,
+            "stageName": "Final Inspection",
+            "equipment": "Inspection table",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Perform incoming inspection according to company standard"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        }
+    ]
+}

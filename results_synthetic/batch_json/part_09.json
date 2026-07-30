@@ -1,0 +1,178 @@
+{
+  "inputComponent": [
+    {
+      "componentName": "Valve seat",
+      "componentDetails": "Machined metal component (synthetic test part)"
+    }
+  ],
+  "stages": [
+    {
+      "stageNumber": 1,
+      "stageName": "Laser cutting",
+      "equipment": "Universal PLS6MW laser system",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Load sheet"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Cut contour by program"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Focusing lens"
+        }
+      ]
+    },
+    {
+      "stageNumber": 2,
+      "stageName": "Bending",
+      "equipment": "Manual folding machine KNUTH SBS 1020;2,5",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Set bending angle"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Bend flanges"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Bending dies"
+        }
+      ]
+    },
+    {
+      "stageNumber": 3,
+      "stageName": "Milling",
+      "equipment": "Knuth Tool milling machine WF 4.1",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Fix workpiece on table"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Rough milling of contour"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Mill pockets and slots"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "End mill",
+          "standard": "ISO 1641"
+        },
+        {
+          "toolingName": "Machine vice",
+          "standard": "ISO 16156"
+        }
+      ]
+    },
+    {
+      "stageNumber": 4,
+      "stageName": "Drilling",
+      "equipment": "Knuth KST Bench drill press",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Mark hole centres"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Drill holes"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Countersink holes"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Twist drill",
+          "standard": "ISO 235"
+        }
+      ]
+    },
+    {
+      "stageNumber": 5,
+      "stageName": "Bench work",
+      "equipment": "Workbench",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Deburr all edges"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Hand-fit mating surfaces"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Clean the part"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Flat file",
+          "standard": "ISO 234-1"
+        }
+      ]
+    },
+    {
+      "stageNumber": 6,
+      "stageName": "Surface coating",
+      "equipment": "Equipment of the subcontracting enterprise",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Degrease surfaces"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Apply protective coating"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Dry the coating"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Spray gun"
+        }
+      ]
+    },
+    {
+      "stageNumber": 7,
+      "stageName": "Inspection",
+      "equipment": "Inspection table",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Check dimensions against drawing"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Check surface roughness"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Fill inspection report"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Surface roughness tester",
+          "standard": "ISO 21920-3"
+        }
+      ]
+    }
+  ]
+}

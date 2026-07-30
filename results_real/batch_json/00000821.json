@@ -1,0 +1,197 @@
+{
+    "inputComponent": [
+        {
+            "componentName": "Rod, 177.8003х6.3503х6.35 mm",
+            "componentDetails": "Solid rod made of aluminium alloy, dimensions: 177.8003 mm in length, 6.3503 mm in width, 6.35 mm in height"
+        }
+    ],
+    "stages": [
+        {
+            "stageNumber": 1,
+            "stageName": "Analysis of drawing",
+            "equipment": "N/A",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Review technical drawing and specifications"
+                },
+                {
+                    "stepNumber": 2,
+                    "action": "Verify dimensional requirements and tolerances"
+                }
+            ],
+            "tooling": []
+        },
+        {
+            "stageNumber": 2,
+            "stageName": "Cutting",
+            "equipment": "Guillotine shears KNUTH KHT 3220C",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Cut rod to final length of 177.8003 mm"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Vernier caliper",
+                    "standard": "ISO 13385-1"
+                },
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 3,
+            "stageName": "Inspection",
+            "equipment": "Inspection table",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Verify length and cross-sectional dimensions"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                },
+                {
+                    "toolingName": "Outside micrometer",
+                    "standard": "ISO 3611"
+                }
+            ]
+        },
+        {
+            "stageNumber": 4,
+            "stageName": "CNC milling",
+            "equipment": "Vertical machining center",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Machine a through hole with radius 3.18 mm along the entire length (177.8 mm)"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "End mill",
+                    "standard": "ISO 1832"
+                },
+                {
+                    "toolingName": "Workshop fixtures",
+                    "standard": ""
+                },
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                }
+            ]
+        },
+        {
+            "stageNumber": 5,
+            "stageName": "Inspection",
+            "equipment": "Inspection table",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Verify hole radius and depth"
+                },
+                {
+                    "stepNumber": 2,
+                    "action": "Check surface finish and dimensional accuracy"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Radius gauge",
+                    "standard": "ISO 13385-2"
+                },
+                {
+                    "toolingName": "Plain plug gauge",
+                    "standard": "ISO 1938-1"
+                },
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                }
+            ]
+        },
+        {
+            "stageNumber": 6,
+            "stageName": "Bench work",
+            "equipment": "Workbench with fume extraction",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Deburr edges around the hole"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Deburring tool handle",
+                    "standard": ""
+                },
+                {
+                    "toolingName": "Deburring blade",
+                    "standard": ""
+                },
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 7,
+            "stageName": "Inspection",
+            "equipment": "Inspection table",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Final verification of all dimensions and surface quality"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                },
+                {
+                    "toolingName": "Radius gauge",
+                    "standard": "ISO 13385-2"
+                }
+            ]
+        },
+        {
+            "stageNumber": 8,
+            "stageName": "Surface coating",
+            "equipment": "Equipment of the subcontracting enterprise",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Apply protective coating as per technical specification"
+                }
+            ],
+            "tooling": []
+        },
+        {
+            "stageNumber": 9,
+            "stageName": "Final inspection",
+            "equipment": "Inspection table",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Perform incoming inspection according to company standard"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        }
+    ]
+}

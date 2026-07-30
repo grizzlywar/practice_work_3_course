@@ -1,0 +1,202 @@
+{
+    "inputComponent": [
+        {
+            "componentName": "Sheet metal blank",
+            "componentDetails": "Rectangular sheet metal blank, dimensions 25.4003 mm x 63.5003 mm x 6.3503 mm, material: aluminum alloy"
+        }
+    ],
+    "stages": [
+        {
+            "stageNumber": 1,
+            "stageName": "Analysis of drawing",
+            "equipment": "N/A",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Review technical drawing and verify all dimensions and tolerances"
+                },
+                {
+                    "stepNumber": 2,
+                    "action": "Determine machining sequence and required tooling"
+                }
+            ],
+            "tooling": []
+        },
+        {
+            "stageNumber": 2,
+            "stageName": "Shearing",
+            "equipment": "Hydraulic shearing machine",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Cut sheet metal to size 25.4003 mm x 63.5003 mm"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": "N/A"
+                }
+            ]
+        },
+        {
+            "stageNumber": 3,
+            "stageName": "Inspection",
+            "equipment": "Inspection table",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Verify dimensions using digital caliper"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                }
+            ]
+        },
+        {
+            "stageNumber": 4,
+            "stageName": "CNC milling",
+            "equipment": "Vertical machining center",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Clamp workpiece securely on the table"
+                },
+                {
+                    "stepNumber": 2,
+                    "action": "Milling of outer contour to final dimensions"
+                },
+                {
+                    "stepNumber": 3,
+                    "action": "Drill hole Ø6.36 mm (diameter = 2 × radius) to depth 6.35 mm"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Twist drill",
+                    "standard": "ISO 235"
+                },
+                {
+                    "toolingName": "Workshop fixtures",
+                    "standard": "N/A"
+                },
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                }
+            ]
+        },
+        {
+            "stageNumber": 5,
+            "stageName": "Inspection",
+            "equipment": "Inspection table",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Verify dimensional accuracy of machined features"
+                },
+                {
+                    "stepNumber": 2,
+                    "action": "Check hole diameter and depth using plug gauge"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Plain plug gauge",
+                    "standard": "ISO 1938-1"
+                },
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                }
+            ]
+        },
+        {
+            "stageNumber": 6,
+            "stageName": "Bench work",
+            "equipment": "Workbench with fume extraction",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Break sharp edges using deburring tool"
+                },
+                {
+                    "stepNumber": 2,
+                    "action": "Clean surface with compressed air"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Deburring tool",
+                    "standard": "N/A"
+                },
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": "N/A"
+                }
+            ]
+        },
+        {
+            "stageNumber": 7,
+            "stageName": "Final inspection",
+            "equipment": "Inspection table",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Perform full dimensional verification"
+                },
+                {
+                    "stepNumber": 2,
+                    "action": "Confirm compliance with technical specifications"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                },
+                {
+                    "toolingName": "Plain plug gauge",
+                    "standard": "ISO 1938-1"
+                }
+            ]
+        },
+        {
+            "stageNumber": 8,
+            "stageName": "Surface coating",
+            "equipment": "Equipment of the subcontracting enterprise",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Apply protective coating to prevent corrosion"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": "N/A"
+                }
+            ]
+        },
+        {
+            "stageNumber": 9,
+            "stageName": "Final inspection after coating",
+            "equipment": "Inspection table",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Verify coating uniformity and adhesion"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": "N/A"
+                }
+            ]
+        }
+    ]
+}

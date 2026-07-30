@@ -1,0 +1,13 @@
+﻿n_parts,seed,operations,naive,greedy,graph,ilp,ilp_status
+3,0,18,16,12,9,9,Optimal
+3,1,19,18,15,12,12,Optimal
+3,2,16,14,13,9,9,Optimal
+4,0,26,25,24,16,16,Optimal
+4,1,29,28,25,18,18,"fallback (no assignment, Not Solved)"
+4,2,26,25,23,19,19,Optimal
+5,0,31,29,23,18,17,Optimal
+5,1,30,29,24,15,14,Optimal
+5,2,33,32,26,20,18,Optimal
+6,0,40,38,26,20,19,Optimal
+6,1,39,38,29,25,21,Optimal
+6,2,36,35,25,21,20,Optimal

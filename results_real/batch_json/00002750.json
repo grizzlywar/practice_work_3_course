@@ -1,0 +1,215 @@
+{
+    "inputComponent": [
+        {
+            "componentName": "Rectangular block, 20.9003×38.9003×8.4003 mm",
+            "componentDetails": "Rectangular block made of aluminum alloy, with one through hole of radius 3.5 mm and depth 8.0 mm"
+        }
+    ],
+    "stages": [
+        {
+            "stageNumber": 1,
+            "stageName": "Cutting",
+            "equipment": "Knuth ABS 320B Fully automatic band saw",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Cut raw material to size 20.9003×38.9003×8.4003 mm"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                },
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 2,
+            "stageName": "Milling",
+            "equipment": "Haas Super Mini Mill CNC Vertical Machining Center",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Install and clamp workpiece using workshop fixtures"
+                },
+                {
+                    "stepNumber": 2,
+                    "action": "Mill flat surfaces to achieve final dimensions 20.9003×38.9003×8.4003 mm"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Workshop fixtures",
+                    "standard": ""
+                },
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                },
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 3,
+            "stageName": "Inspection",
+            "equipment": "Inspection table",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Verify external dimensions using digital caliper"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                },
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 4,
+            "stageName": "CNC machining center operations",
+            "equipment": "Haas Super Mini Mill CNC Vertical Machining Center",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Drill a hole with radius 3.5 mm using twist drill"
+                },
+                {
+                    "stepNumber": 2,
+                    "action": "Counterbore the hole to depth 8.0 mm"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Twist drill",
+                    "standard": "ISO 235"
+                },
+                {
+                    "toolingName": "Plain plug gauge",
+                    "standard": "ISO 1938-1"
+                },
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                },
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 5,
+            "stageName": "Inspection",
+            "equipment": "Inspection table",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Verify hole diameter and depth using plain plug gauge and digital caliper"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Plain plug gauge",
+                    "standard": "ISO 1938-1"
+                },
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                },
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 6,
+            "stageName": "Bench work",
+            "equipment": "Workbench with fume extraction",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Break sharp edges using deburring tool"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Deburring tool",
+                    "standard": ""
+                },
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 7,
+            "stageName": "Inspection",
+            "equipment": "Inspection table",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Perform final dimensional verification"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                },
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 8,
+            "stageName": "Surface coating",
+            "equipment": "Equipment of the subcontracting enterprise",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Apply electroplated coating for corrosion resistance"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 9,
+            "stageName": "Inspection",
+            "equipment": "Inspection table",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Conduct incoming inspection of coated part"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        }
+    ]
+}

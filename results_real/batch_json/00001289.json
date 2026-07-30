@@ -1,0 +1,235 @@
+{
+    "inputComponent": [
+        {
+            "componentName": "Rectangular block, 150.001 x 173.2061 x 50.001 mm",
+            "componentDetails": "Solid block of aluminum alloy, dimensions: 150.001 mm (length), 173.2061 mm (width), 50.001 mm (height)"
+        }
+    ],
+    "stages": [
+        {
+            "stageNumber": 1,
+            "stageName": "Cutting",
+            "equipment": "Knuth ABS 320B Fully automatic band saw",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Cut the raw material to size 150.001 x 173.2061 x 50.001 mm"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                },
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 2,
+            "stageName": "Milling",
+            "equipment": "Vertical machining center",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Machine flat surfaces to final dimensions using face milling"
+                },
+                {
+                    "stepNumber": 2,
+                    "action": "Create stepped recesses on one side with precision depth control"
+                },
+                {
+                    "stepNumber": 3,
+                    "action": "Perform profiling along outer and inner contours"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "End mill",
+                    "standard": "ISO 1832"
+                },
+                {
+                    "toolingName": "Workshop fixtures",
+                    "standard": ""
+                },
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                }
+            ]
+        },
+        {
+            "stageNumber": 3,
+            "stageName": "Inspection",
+            "equipment": "Inspection table",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Verify external dimensions and step depths"
+                },
+                {
+                    "stepNumber": 2,
+                    "action": "Check surface flatness and profile accuracy"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                },
+                {
+                    "toolingName": "Dial indicator",
+                    "standard": ""
+                },
+                {
+                    "toolingName": "Surface roughness standards set",
+                    "standard": "ISO 21920"
+                },
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 4,
+            "stageName": "CNC milling",
+            "equipment": "Haas Super Mini Mill CNC Vertical Machining Center",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Install workpiece and perform precise alignment"
+                },
+                {
+                    "stepNumber": 2,
+                    "action": "Machine internal features and fine-tune dimensional accuracy"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Ball nose end mill",
+                    "standard": "ISO 1832"
+                },
+                {
+                    "toolingName": "Workshop fixtures",
+                    "standard": ""
+                },
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                }
+            ]
+        },
+        {
+            "stageNumber": 5,
+            "stageName": "Inspection",
+            "equipment": "Inspection table",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Final verification of all dimensions and geometric tolerances"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                },
+                {
+                    "toolingName": "Dial bore gauge",
+                    "standard": "ISO 463"
+                },
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 6,
+            "stageName": "Bench work",
+            "equipment": "Workbench with fume extraction",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Break sharp edges and chamfer corners"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Hand file",
+                    "standard": ""
+                },
+                {
+                    "toolingName": "Deburring tool handle",
+                    "standard": ""
+                },
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 7,
+            "stageName": "Inspection",
+            "equipment": "Inspection table",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Verify edge break and surface finish"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Radius gauge",
+                    "standard": "ISO 13385-2"
+                },
+                {
+                    "toolingName": "Digital caliper",
+                    "standard": "ISO 13385-1"
+                },
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 8,
+            "stageName": "Surface coating",
+            "equipment": "Equipment of the subcontracting enterprise",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Apply protective electroplated coating"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        },
+        {
+            "stageNumber": 9,
+            "stageName": "Inspection",
+            "equipment": "Inspection table",
+            "steps": [
+                {
+                    "stepNumber": 1,
+                    "action": "Perform incoming inspection of coated product"
+                }
+            ],
+            "tooling": [
+                {
+                    "toolingName": "Industrial metal bins",
+                    "standard": ""
+                }
+            ]
+        }
+    ]
+}

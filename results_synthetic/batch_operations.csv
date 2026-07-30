@@ -1,0 +1,77 @@
+﻿part_id,part_name,stage_number,stage_name,equipment,equipment_raw,n_steps,tooling
+part_01,Gear housing,1,Cutting,trumpf tc l laser cutting machine,TRUMPF TC L Laser cutting machine,3,Band saw blade; Vernier caliper
+part_01,Gear housing,2,Milling,haas super mini mill cnc vertical machining center,Haas Super Mini Mill CNC Vertical machining center,3,End mill
+part_01,Gear housing,3,Bending,"manual folding machine knuth sbs 1020;2,5","Manual folding machine KNUTH SBS 1020;2,5",2,Bending dies; Protractor
+part_01,Gear housing,4,Bench work,workbench,Workbench,2,Flat file; Deburring tool
+part_01,Gear housing,5,Inspection,inspection table,Inspection table,3,Surface roughness tester
+part_02,Flange bracket,1,Cutting,guillotine shears knuth kht 2504f,Guillotine shears KNUTH KHT 2504F,3,Vernier caliper; Band saw blade
+part_02,Flange bracket,2,Bending,"manual folding machine knuth sbs 1020;2,5","Manual folding machine KNUTH SBS 1020;2,5",2,Protractor
+part_02,Flange bracket,3,Milling,knuth tool milling machine wf 4.1,Knuth Tool milling machine WF 4.1,2,Machine vice
+part_02,Flange bracket,4,Inspection,inspection table,Inspection table,2,Vernier caliper; Surface roughness tester
+part_03,Support arm,1,Cutting,trumpf tc l laser cutting machine,TRUMPF TC L Laser cutting machine,3,Vernier caliper
+part_03,Support arm,2,CNC machining center operations,haas super mini mill cnc vertical machining center,Haas Super Mini Mill CNC Vertical machining center,4,CMM probe; Tap
+part_03,Support arm,3,Drilling,knuth kst bench drill press,Knuth KST Bench drill press,2,Countersink
+part_03,Support arm,4,Turning,universal screw-cutting lathe 16b16kp,Universal screw-cutting lathe 16B16KP,2,Turning tool holder
+part_03,Support arm,5,Bench work,bench work table,Bench work table,2,Deburring tool; Flat file
+part_03,Support arm,6,Surface coating,equipment of the subcontracting enterprise,Equipment of the subcontracting enterprise,2,Spray gun
+part_03,Support arm,7,Inspection,inspection table,Inspection table,3,Micrometer
+part_04,Tension bracket,1,Cutting,cut-off machine jet jcom-400n,Cut-off machine JET JCOM-400N,2,Band saw blade; Vernier caliper
+part_04,Tension bracket,2,Bending,"manual folding machine knuth sbs 1020;2,5","Manual folding machine KNUTH SBS 1020;2,5",2,Protractor
+part_04,Tension bracket,3,Drilling,knuth kst bench drill press,Knuth KST Bench drill press,2,Countersink
+part_04,Tension bracket,4,Milling,knuth tool milling machine wf 4.1,Knuth Tool milling machine WF 4.1,3,Face mill
+part_04,Tension bracket,5,Electrical discharge machining (EDM),knuth smart dem cnc electric discharge machine,Knuth Smart DEM CNC Electric Discharge Machine,3,Brass wire
+part_04,Tension bracket,6,Inspection,inspection table,Inspection table,2,Micrometer; Surface roughness tester
+part_05,Nozzle body,1,Laser cutting,universal pls6mw laser system,Universal PLS6MW laser system,2,Focusing lens
+part_05,Nozzle body,2,CNC machining center operations,haas super mini mill cnc vertical machining center,Haas Super Mini Mill CNC Vertical machining center,2,End mill; CMM probe
+part_05,Nozzle body,3,Turning,universal screw-cutting lathe izh 250itvm.01,Universal screw-cutting lathe IZH 250ITVM.01,2,Three-jaw chuck
+part_05,Nozzle body,4,Milling,haas super mini mill cnc vertical machining center,Haas Super Mini Mill CNC Vertical machining center,3,End mill; Face mill
+part_05,Nozzle body,5,Electrical discharge machining (EDM),knuth smart dem cnc electric discharge machine,Knuth Smart DEM CNC Electric Discharge Machine,3,Brass wire; Copper electrode
+part_05,Nozzle body,6,Bench work,bench work table,Bench work table,2,Deburring tool; Flat file
+part_05,Nozzle body,7,Inspection,inspection table,Inspection table,2,Vernier caliper; Micrometer
+part_06,Mounting plate,1,Cutting,knuth abs 320b fully automatic band saw,Knuth ABS 320B Fully automatic band saw,2,Vernier caliper
+part_06,Mounting plate,2,CNC machining center operations,haas super mini mill cnc vertical machining center,Haas Super Mini Mill CNC Vertical machining center,2,End mill; CMM probe
+part_06,Mounting plate,3,Milling,haas super mini mill cnc vertical machining center,Haas Super Mini Mill CNC Vertical machining center,3,Machine vice; Face mill
+part_06,Mounting plate,4,Turning,universal screw-cutting lathe izh 250itvm.01,Universal screw-cutting lathe IZH 250ITVM.01,2,Carbide insert
+part_06,Mounting plate,5,Bench work,bench work table,Bench work table,2,Flat file; Deburring tool
+part_06,Mounting plate,6,Surface coating,equipment of the subcontracting enterprise,Equipment of the subcontracting enterprise,2,Spray gun
+part_06,Mounting plate,7,Inspection,inspection table,Inspection table,2,Vernier caliper; Surface roughness tester
+part_07,Locating pin block,1,Cutting,trumpf tc l laser cutting machine,TRUMPF TC L Laser cutting machine,3,Vernier caliper; Band saw blade
+part_07,Locating pin block,2,Turning,jet jtl-618dtc dro lathe,JET JTL-618DTC DRO lathe,4,Turning tool holder
+part_07,Locating pin block,3,CNC machining center operations,haas super mini mill cnc vertical machining center,Haas Super Mini Mill CNC Vertical machining center,2,End mill; CMM probe
+part_07,Locating pin block,4,Drilling,knuth kst bench drill press,Knuth KST Bench drill press,2,Countersink; Drill chuck
+part_07,Locating pin block,5,Milling,knuth tool milling machine wf 4.1,Knuth Tool milling machine WF 4.1,2,Machine vice
+part_07,Locating pin block,6,Bench work,bench work table,Bench work table,2,Deburring tool; Flat file
+part_07,Locating pin block,7,Surface coating,equipment of the subcontracting enterprise,Equipment of the subcontracting enterprise,3,Spray gun
+part_07,Locating pin block,8,Inspection,inspection table,Inspection table,3,Vernier caliper; Surface roughness tester
+part_08,Drive shaft,1,Laser cutting,trumpf tc l laser cutting machine,TRUMPF TC L Laser cutting machine,2,Focusing lens
+part_08,Drive shaft,2,Bending,"manual folding machine knuth sbs 1020;2,5","Manual folding machine KNUTH SBS 1020;2,5",2,Bending dies; Protractor
+part_08,Drive shaft,3,Drilling,knuth kst bench drill press,Knuth KST Bench drill press,2,Twist drill; Countersink
+part_08,Drive shaft,4,Bench work,bench work table,Bench work table,3,Flat file
+part_08,Drive shaft,5,Inspection,inspection table,Inspection table,3,Vernier caliper
+part_09,Valve seat,1,Laser cutting,universal pls6mw laser system,Universal PLS6MW laser system,2,Focusing lens
+part_09,Valve seat,2,Bending,"manual folding machine knuth sbs 1020;2,5","Manual folding machine KNUTH SBS 1020;2,5",2,Bending dies
+part_09,Valve seat,3,Milling,knuth tool milling machine wf 4.1,Knuth Tool milling machine WF 4.1,3,End mill; Machine vice
+part_09,Valve seat,4,Drilling,knuth kst bench drill press,Knuth KST Bench drill press,3,Twist drill
+part_09,Valve seat,5,Bench work,workbench,Workbench,3,Flat file
+part_09,Valve seat,6,Surface coating,equipment of the subcontracting enterprise,Equipment of the subcontracting enterprise,3,Spray gun
+part_09,Valve seat,7,Inspection,inspection table,Inspection table,3,Surface roughness tester
+part_10,Coupling hub,1,Laser cutting,universal pls6mw laser system,Universal PLS6MW laser system,2,Focusing lens
+part_10,Coupling hub,2,Electrical discharge machining (EDM),mitsubishi mv2400s cnc wire electrical discharge machine,Mitsubishi MV2400S CNC Wire Electrical Discharge Machine,3,Brass wire; Copper electrode
+part_10,Coupling hub,3,Bending,"manual folding machine knuth sbs 1020;2,5","Manual folding machine KNUTH SBS 1020;2,5",2,Protractor
+part_10,Coupling hub,4,Bench work,workbench,Workbench,3,Flat file; Deburring tool
+part_10,Coupling hub,5,Surface coating,equipment of the subcontracting enterprise,Equipment of the subcontracting enterprise,3,Spray gun
+part_10,Coupling hub,6,Inspection,inspection table,Inspection table,2,Surface roughness tester; Micrometer
+part_11,Clamp body,1,Cutting,knuth abs 320b fully automatic band saw,Knuth ABS 320B Fully automatic band saw,3,Vernier caliper
+part_11,Clamp body,2,Bending,"manual folding machine knuth sbs 1020;2,5","Manual folding machine KNUTH SBS 1020;2,5",2,Protractor; Bending dies
+part_11,Clamp body,3,Drilling,bench drilling machine 2m112,Bench drilling machine 2M112,2,Twist drill; Countersink
+part_11,Clamp body,4,Bench work,workbench,Workbench,2,Deburring tool
+part_11,Clamp body,5,Surface coating,workbench with fume extraction,Workbench with fume extraction,3,Spray gun
+part_11,Clamp body,6,Inspection,inspection table,Inspection table,3,Micrometer; Vernier caliper
+part_12,Slide block,1,Laser cutting,trumpf tc l laser cutting machine,TRUMPF TC L Laser cutting machine,2,Focusing lens
+part_12,Slide block,2,CNC machining center operations,haas super mini mill cnc vertical machining center,Haas Super Mini Mill CNC Vertical machining center,4,CMM probe
+part_12,Slide block,3,Milling,knuth tool milling machine wf 4.1,Knuth Tool milling machine WF 4.1,3,Machine vice; Face mill
+part_12,Slide block,4,Drilling,knuth kst bench drill press,Knuth KST Bench drill press,2,Drill chuck; Twist drill
+part_12,Slide block,5,Electrical discharge machining (EDM),mitsubishi mv2400s cnc wire electrical discharge machine,Mitsubishi MV2400S CNC Wire Electrical Discharge Machine,2,Brass wire; Copper electrode
+part_12,Slide block,6,Bench work,workbench,Workbench,3,Deburring tool
+part_12,Slide block,7,Surface coating,equipment of the subcontracting enterprise,Equipment of the subcontracting enterprise,2,Spray gun
+part_12,Slide block,8,Inspection,inspection table,Inspection table,3,Surface roughness tester

@@ -1,0 +1,150 @@
+{
+  "inputComponent": [
+    {
+      "componentName": "Tension bracket",
+      "componentDetails": "Machined metal component (synthetic test part)"
+    }
+  ],
+  "stages": [
+    {
+      "stageNumber": 1,
+      "stageName": "Cutting",
+      "equipment": "Cut-off machine JET JCOM-400N",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Analyse the drawing"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Cut the workpiece to size"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Band saw blade",
+          "standard": "ISO 4875"
+        },
+        {
+          "toolingName": "Vernier caliper",
+          "standard": "ISO 13385-1"
+        }
+      ]
+    },
+    {
+      "stageNumber": 2,
+      "stageName": "Bending",
+      "equipment": "Manual folding machine KNUTH SBS 1020;2,5",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Set bending angle"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Bend flanges"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Protractor"
+        }
+      ]
+    },
+    {
+      "stageNumber": 3,
+      "stageName": "Drilling",
+      "equipment": "Knuth KST Bench drill press",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Mark hole centres"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Drill holes"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Countersink",
+          "standard": "ISO 3294"
+        }
+      ]
+    },
+    {
+      "stageNumber": 4,
+      "stageName": "Milling",
+      "equipment": "Knuth Tool milling machine WF 4.1",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Fix workpiece on table"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Rough milling of contour"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Mill pockets and slots"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Face mill",
+          "standard": "ISO 6462"
+        }
+      ]
+    },
+    {
+      "stageNumber": 5,
+      "stageName": "Electrical discharge machining (EDM)",
+      "equipment": "Knuth Smart DEM CNC Electric Discharge Machine",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Mount electrode"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Burn internal profile"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Flush and inspect cavity"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Brass wire"
+        }
+      ]
+    },
+    {
+      "stageNumber": 6,
+      "stageName": "Inspection",
+      "equipment": "Inspection table",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Check dimensions against drawing"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Check surface roughness"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Micrometer",
+          "standard": "ISO 3611"
+        },
+        {
+          "toolingName": "Surface roughness tester",
+          "standard": "ISO 21920-3"
+        }
+      ]
+    }
+  ]
+}

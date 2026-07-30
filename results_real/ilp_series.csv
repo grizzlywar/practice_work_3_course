@@ -1,0 +1,21 @@
+﻿n_parts,seed,changeovers,status
+6,0,16,Optimal
+6,1,14,Optimal
+6,2,11,Optimal
+6,3,17,Optimal
+6,4,11,Optimal
+10,0,28,Optimal
+10,1,20,Optimal
+10,2,16,Optimal
+10,3,24,Optimal
+10,4,25,Optimal
+14,0,31,Optimal
+14,1,20,Optimal
+14,2,17,Optimal
+14,3,27,Optimal
+14,4,29,"fallback (no assignment, Not Solved)"
+18,0,35,Optimal
+18,1,41,Optimal
+18,2,24,Optimal
+18,3,34,Optimal
+18,4,23,Optimal

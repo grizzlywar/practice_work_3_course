@@ -1,0 +1,4 @@
+﻿method,title,operations,changeovers,makespan_min,reduction_vs_naive_%
+naive,Наивный маршрут (детали по очереди),109,107,3636,0.0
+greedy,Жадный алгоритм,109,68,2856,36.4
+graph,Графовый метод (группировка операций),109,37,2236,65.4

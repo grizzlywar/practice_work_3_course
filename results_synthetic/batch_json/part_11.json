@@ -1,0 +1,156 @@
+{
+  "inputComponent": [
+    {
+      "componentName": "Clamp body",
+      "componentDetails": "Machined metal component (synthetic test part)"
+    }
+  ],
+  "stages": [
+    {
+      "stageNumber": 1,
+      "stageName": "Cutting",
+      "equipment": "Knuth ABS 320B Fully automatic band saw",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Analyse the drawing"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Cut the workpiece to size"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Deburr sharp edges"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Vernier caliper",
+          "standard": "ISO 13385-1"
+        }
+      ]
+    },
+    {
+      "stageNumber": 2,
+      "stageName": "Bending",
+      "equipment": "Manual folding machine KNUTH SBS 1020;2,5",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Set bending angle"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Bend flanges"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Protractor"
+        },
+        {
+          "toolingName": "Bending dies"
+        }
+      ]
+    },
+    {
+      "stageNumber": 3,
+      "stageName": "Drilling",
+      "equipment": "Bench drilling machine 2M112",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Mark hole centres"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Drill holes"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Twist drill",
+          "standard": "ISO 235"
+        },
+        {
+          "toolingName": "Countersink",
+          "standard": "ISO 3294"
+        }
+      ]
+    },
+    {
+      "stageNumber": 4,
+      "stageName": "Bench work",
+      "equipment": "Workbench",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Deburr all edges"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Hand-fit mating surfaces"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Deburring tool"
+        }
+      ]
+    },
+    {
+      "stageNumber": 5,
+      "stageName": "Surface coating",
+      "equipment": "Workbench with fume extraction",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Degrease surfaces"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Apply protective coating"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Dry the coating"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Spray gun"
+        }
+      ]
+    },
+    {
+      "stageNumber": 6,
+      "stageName": "Inspection",
+      "equipment": "Inspection table",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Check dimensions against drawing"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Check surface roughness"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Fill inspection report"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Micrometer",
+          "standard": "ISO 3611"
+        },
+        {
+          "toolingName": "Vernier caliper",
+          "standard": "ISO 13385-1"
+        }
+      ]
+    }
+  ]
+}

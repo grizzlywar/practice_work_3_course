@@ -1,0 +1,174 @@
+{
+  "inputComponent": [
+    {
+      "componentName": "Mounting plate",
+      "componentDetails": "Machined metal component (synthetic test part)"
+    }
+  ],
+  "stages": [
+    {
+      "stageNumber": 1,
+      "stageName": "Cutting",
+      "equipment": "Knuth ABS 320B Fully automatic band saw",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Analyse the drawing"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Cut the workpiece to size"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Vernier caliper",
+          "standard": "ISO 13385-1"
+        }
+      ]
+    },
+    {
+      "stageNumber": 2,
+      "stageName": "CNC machining center operations",
+      "equipment": "Haas Super Mini Mill CNC Vertical machining center",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Load CNC program"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Finish milling of surfaces"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "End mill",
+          "standard": "ISO 1641"
+        },
+        {
+          "toolingName": "CMM probe"
+        }
+      ]
+    },
+    {
+      "stageNumber": 3,
+      "stageName": "Milling",
+      "equipment": "Haas Super Mini Mill CNC Vertical machining center",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Fix workpiece on table"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Rough milling of contour"
+        },
+        {
+          "stepNumber": 3,
+          "action": "Mill pockets and slots"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Machine vice",
+          "standard": "ISO 16156"
+        },
+        {
+          "toolingName": "Face mill",
+          "standard": "ISO 6462"
+        }
+      ]
+    },
+    {
+      "stageNumber": 4,
+      "stageName": "Turning",
+      "equipment": "Universal screw-cutting lathe IZH 250ITVM.01",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Mount workpiece in chuck"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Rough turning of outer diameter"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Carbide insert",
+          "standard": "ISO 1832"
+        }
+      ]
+    },
+    {
+      "stageNumber": 5,
+      "stageName": "Bench work",
+      "equipment": "Bench work table",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Deburr all edges"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Hand-fit mating surfaces"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Flat file",
+          "standard": "ISO 234-1"
+        },
+        {
+          "toolingName": "Deburring tool"
+        }
+      ]
+    },
+    {
+      "stageNumber": 6,
+      "stageName": "Surface coating",
+      "equipment": "Equipment of the subcontracting enterprise",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Degrease surfaces"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Apply protective coating"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Spray gun"
+        }
+      ]
+    },
+    {
+      "stageNumber": 7,
+      "stageName": "Inspection",
+      "equipment": "Inspection table",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "Check dimensions against drawing"
+        },
+        {
+          "stepNumber": 2,
+          "action": "Check surface roughness"
+        }
+      ],
+      "tooling": [
+        {
+          "toolingName": "Vernier caliper",
+          "standard": "ISO 13385-1"
+        },
+        {
+          "toolingName": "Surface roughness tester",
+          "standard": "ISO 21920-3"
+        }
+      ]
+    }
+  ]
+}
